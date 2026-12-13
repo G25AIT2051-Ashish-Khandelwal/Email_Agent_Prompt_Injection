@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/29320520/README.md)
-# Cybersecurity Assignment 2 — Prompt Injection Vulnerability Demo
+# Cybersecurity— Prompt Injection Vulnerability Demo
 ## Complete Project Documentation
 
 ---
